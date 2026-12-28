@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path=".github/workflows/publish-nuget.yml" />
+    <File Path=".gitignore" />
+    <File Path="App.Repository.Npgsql/README.md" />
+    <File Path="cmd.ps1" />
+    <File Path="LICENCE.txt" />
+    <File Path="publish.ps1" />
+  </Folder>
+  <Project Path="App.Repository.Npgsql/App.Repository.Npgsql.csproj" />
+</Solution>
